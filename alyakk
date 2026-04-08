@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Alya & Rifky</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffe6f0, #e6f0ff);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .title {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Alya & Rifky</h1>
+  <p>Our Simple Portfolio 💖</p>
+</header><div class="container">  <div class="card">
+    <div class="title">Tentang Kami</div>
+    <p>
+      Halo! Kami Alya dan Rifky Fahrezy D. Ini adalah portfolio sederhana kami yang dibuat dengan penuh cinta 💕.
+    </p>
+  </div>  <div class="card">
+    <div class="title">Rifky Fahrezy D.</div>
+    <p>
+      (Tambahkan deskripsi tentang Rifky di sini — hobi, keahlian, dll)
+    </p>
+  </div>  <div class="card">
+    <div class="title">Alya</div>
+    <p>
+      (Tambahkan deskripsi tentang Alya di sini — hobi, keahlian, dll)
+    </p>
+  </div>  <div class="card">
+    <div class="title">Proyek</div>
+    <ul>
+      <li>Project 1</li>
+      <li>Project 2</li>
+      <li>Project 3</li>
+    </ul>
+  </div></div><footer>
+  Dibuat oleh Alya ❤️ Rifky
+</footer></body>
+</html>
